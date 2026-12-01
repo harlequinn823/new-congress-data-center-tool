@@ -16,3 +16,20 @@
 @media (max-width: 700px) { .homepage-preview .sectiontop { flex-wrap: wrap; } }
 
 .directory-instructions{font-weight:700;color:var(--ink);margin:12px 0 0}
+
+/* November 23 editorial presentation update; supplied brand assets preserved. */
+body{font-size:16px}header .brand-logo{margin:0;width:150px;height:auto}.hero{display:block}.hero h1{max-width:1000px}.overview-hero .lede{max-width:1000px}.state-heading{margin:36px 0 18px}.scope-title,.directory-title{font-size:30px;margin:0 0 20px;letter-spacing:-.6px}.barhead,.legend,nav a,button,.button,.filters label,.label-guide{font-size:14px}.tag{font-size:12px}.coverage-note{margin-top:32px}.homepage-preview .note{font-size:14px}.preview-all button{min-height:44px}summary{min-height:30px}.barhead>span{min-width:0}header{min-height:92px}@media(max-width:550px){header .brand{display:flex}header .brand-logo{margin:0;width:142px}.barhead{align-items:flex-start}h1{letter-spacing:-1px}.overview-hero h1{font-size:31px}.scope-title,.directory-title{font-size:27px}}
+
+/* Four targeted November 23 refinements; existing typography and layout retained. */
+.coverage-disclosure{background:#f5f6f6;border-top:1px solid var(--line);padding:14px 16px;margin-top:28px}.coverage-disclosure h2{font-family:inherit;font-size:14px;letter-spacing:normal;margin:0 0 6px}.coverage-disclosure details{margin:0;font-size:13px}.coverage-disclosure summary{min-height:32px;padding:4px 0}.coverage-disclosure p{margin:8px 0}.source-verification{margin:16px 0}.source-verification h3{margin:0 0 8px}.election-qualification{color:var(--muted);overflow-wrap:anywhere}
+
+:focus-visible { outline: 3px solid #2463c4; outline-offset: 3px; }
+.policy-tags { display: flex; flex-wrap: wrap; gap: .35rem .7rem; list-style: none; padding: 0; color: var(--muted); font-size: .82rem; }
+.policy-tags li { overflow-wrap: anywhere; }
+@media print {
+  .profilegrid { display: block; }
+  .evidence, blockquote { break-inside: avoid; }
+  .panel { overflow: visible; box-shadow: none; }
+  .tiny a, .evidence a { overflow-wrap: anywhere; }
+  .policy-tags { color: #222; }
+}
