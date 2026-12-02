@@ -34,8 +34,8 @@
     "house": "https://clerk.house.gov/evs/2026/roll312",
     "senate": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00254.htm"
   },
-  "version": "3.7 editorial release candidate R4",
-  "asOf": "2026-11-30",
+  "version": "3.8 editorial release R5",
+  "asOf": "2026-12-02",
   "members": [
     {
       "id": "amish-shah",
@@ -7969,12 +7969,12 @@
         "https://www.senate.gov/artandhistory/history/resources/pdf/chronlist.pdf"
       ],
       "electionSource": {
-        "title": "NBC News election results",
-        "url": "https://www.nbcnews.com/politics/2026-elections/senate-results"
+        "title": "Kansas Secretary of State: official general election vote totals",
+        "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf#page=1"
       },
       "electionDate": "2026-11-03",
-      "electionReviewedAt": "2026-11-27",
-      "electionStatus": "As of November 27, 2026, NBC identified Hamilton as the seat winner and Kansas had scheduled its state canvass for December 1. A recount was requested in three counties. Shawnee County approved its recount and Johnson County scheduled its recount canvass. Candidate-level certification was not independently verified.",
+      "electionReviewedAt": "2026-12-02",
+      "electionStatus": "Election update, December 1, 2026: Kansas certified the November 3 general election results. The official totals list Adam Hamilton with 572,401 votes (51.17%). A recount in three counties added two votes to his total.",
       "electionEvidence": [
         {
           "title": "NBC News election results",
@@ -7987,6 +7987,18 @@
         {
           "title": "Additional election or service reference",
           "url": "https://www.sos.ks.gov/media/press-releases/2026/11-16-26-state-board-of-canvassers-to-meet.html"
+        },
+        {
+          "title": "Kansas Secretary of State: official general election vote totals",
+          "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf#page=1"
+        },
+        {
+          "title": "Kansas statewide certification, December 1",
+          "url": "https://www.sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html"
+        },
+        {
+          "title": "Kansas Reflector: recount and certification",
+          "url": "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/"
         }
       ],
       "verificationFlags": [],
@@ -9696,10 +9708,10 @@
       "date": "2026-11-19",
       "title": "Bipartisan American Affordability and Jobs Act of 2026",
       "bill": "H.R. 2347 (Senate amendment); original package S. 5653",
-      "status": "Passed Senate / awaiting House action",
+      "status": "Passed both chambers / awaiting presidential signature",
       "actor": "Senate; permitting package led by Shelley Moore Capito, Mike Lee, Sheldon Whitehouse and Martin Heinrich",
       "party": "Bipartisan",
-      "summary": "The Senate substituted a permitting package for the House-passed tax bill and passed the amended H.R. 2347 by 62–33 on November 19. The Senate action was sent to the House November 24. The amended text addresses electricity costs, separate EIA reporting and neutral technical assistance for host governments.",
+      "summary": "The Senate substituted a permitting package for the House-passed tax bill and passed the amended H.R. 2347 by 62–33 on November 19. The Senate action was sent to the House November 24. The amended text addresses electricity costs, separate EIA reporting and neutral technical assistance for host governments. On December 1, the House concurred in the Senate amendment by 249–176. Both chambers have passed the measure; enactment has not been confirmed.",
       "sources": [
         {
           "title": "GovInfo: Senate-engrossed amendment to H.R. 2347",
@@ -9744,6 +9756,15 @@
         {
           "title": "Official record 5",
           "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5653.xml"
+        },
+        {
+          "title": "U.S. House Clerk: December 1 roll call 332",
+          "url": "https://clerk.house.gov/Votes/MemberVotes",
+          "date": "2026-12-01",
+          "locator": "H.R. 2347, motion to concur in Senate amendment, 249–176, 8 not voting",
+          "evidenceType": "Official vote record",
+          "accessDate": "2026-12-02",
+          "verificationStatus": "verified_accessible_primary"
         }
       ],
       "themes": [
@@ -9753,7 +9774,7 @@
         "Water",
         "Local control"
       ],
-      "statusAsOf": "2026-11-27",
+      "statusAsOf": "2026-12-02",
       "votes": {
         "senate": {
           "date": "2026-11-19",
@@ -9761,6 +9782,13 @@
           "nay": 33,
           "notVoting": 5,
           "rollCall": 270
+        },
+        "house": {
+          "date": "2026-12-01",
+          "yea": 249,
+          "nay": 176,
+          "notVoting": 8,
+          "rollCall": 332
         }
       },
       "principalProvisions": [
@@ -9800,8 +9828,8 @@
         }
       ],
       "caveat": "These provisions are in the Senate-amended permitting package, rather than the original H.R. 2347 tax proposal. A vote on this multipurpose bill does not by itself establish a member’s position on each data center provision.",
-      "latestActionDate": "HR2347 2026-11-24 | S5653 2026-09-30",
-      "latestAction": "HR2347 Message on Senate action sent to the House. | S5653 Read twice and referred to the Committee on Energy and Natural Resources.",
+      "latestActionDate": "HR2347 2026-12-01 | S5653 2026-09-30",
+      "latestAction": "HR2347 House concurred in Senate amendment, roll call 332. | S5653 Read twice and referred to the Committee on Energy and Natural Resources.",
       "officialTitle": "HR2347 Bipartisan American Affordability and Jobs Act of 2026 | S5653 Bipartisan American Affordability and Jobs Act of 2026",
       "sponsors": "HR2347 Rep. Smucker, Lloyd [R-PA-11] | S5653 Sen. Capito, Shelley Moore [R-WV]",
       "cosponsors": "HR2347 Rep. Moore, Gwen [D-WI-4], Rep. Meeks, Gregory W. [D-NY-5], Rep. Tenney, Claudia [R-NY-24] | S5653 Sen. Lee, Mike [R-UT], Sen. Whitehouse, Sheldon [D-RI], Sen. Heinrich, Martin [D-NM]",
@@ -10018,12 +10046,11 @@
   },
   "statusLabels": {
     "Passed House / Senate cloture failed": "Passed House; stalled in Senate",
-    "Passed Senate / awaiting House action": "Passed Senate; awaiting House action",
     "Submitted / ordered to lie on the table": "Submitted amendment; not adopted"
   },
   "coverageNote": "We reviewed 129 incoming members of the 120th Congress, including 110 representatives and 19 senators. We include first-time members, former members returning after a break in service and sitting members elected to the other chamber. Members reelected to the same chamber fall outside this project. Election information was checked through November 27, 2026, at 1:15 p.m. Eastern. Specifically dated factual updates to election, service or source-access information may follow that cutoff. These updates do not constitute a new review of all members’ policy positions.",
   "timing": "Minnesota’s 1st District is excluded pending a recount. Louisiana’s 5th and 6th districts are excluded pending December 12 runoffs. The denominator will change only after we verify an outcome and review the incoming member’s eligibility.",
   "electionCopy": "Each profile gives the election date and the strongest result we could document for that seat. A newsroom call identifies the reported winner. Election officials may subsequently post vote totals, canvass the election and certify results. A statewide announcement documents the state’s action. A candidate-level record identifies the individual result. Some official documents could not be retrieved. In those cases, a profile describes what we could verify. Taking the oath of office is a separate event.",
   "classificationCopy": "We count a member in each category supported by the evidence. A member can support a project in one place and oppose construction elsewhere. Most percentages use all 129 people. Chamber percentages use the relevant chamber.\n\n- **Supports development** includes a specific project endorsement or support subject to stated conditions. Recognizing jobs or tax revenue alone is insufficient.\n- **Opposes development** includes broad or geographically defined opposition and construction moratoriums. Objections to one site alone do not establish a broader position. A pause pending safeguards also supports a regulation label. A study-only pause requires separate evidence for regulation.\n- **Supports regulation** includes explicit requirements, standards or substantive safeguards at the federal, state or local level. Required local approval or a community’s power to reject a project qualifies. Consultation, general concerns and voluntary preferences alone are insufficient. A drafted bill is unnecessary.\n- **Legislative actions** can establish regulation support through sponsorship, cosponsorship, affirmative passage votes or affirmative committee votes recommending targeted legislation. We identify the member’s actual role and what the measure would require. Procedural votes and incidental provisions in broad bills alone are insufficient.\n- **Opposes regulation** requires evidence of opposition to identifiable regulatory restrictions. We describe its scope. A negative vote on a multiprovision bill alone does not establish general opposition.\n- **No documented position** means the material reviewed did not establish another qualifying position. It says nothing about the member’s private views.\n\nWe identify who spoke, where a position applies and whether the evidence is a personal statement, campaign material, legislative action or a third party’s account. Source notes explain limitations, including inaccessible originals. The historical page separately tracks selected 119th Congress actions and identifies the executive order as presidential action.",
-  "legislativeReviewNote": "Legislative status checked through November 27, 2026."
+  "legislativeReviewNote": "Legislative status checked through November 27, 2026, with a December 2 update to H.R. 2347."
 }

@@ -120,14 +120,12 @@ function methodology(){
    return `<li><strong>${esc(label)}</strong> ${esc(description)}</li>`;
  }).join('');
  $('#main').innerHTML=`<div class="profilegrid"><div>
- <section class="panel"><h1 class="scope-title">Scope & roster</h1><p>${esc(DATA.coverageNote)}</p>
- <h2>Roster status and election qualifications</h2><p>${esc(DATA.electionCopy)}</p>
- <h3>Pending races & roster exclusions</h3><p>${esc(DATA.timing)}</p>
- <ul>${DATA.pending.map(p=>`<li><strong>${esc(p.state)}</strong> · ${esc(prose(p.description))} <a href="${esc(p.url)}">Election source for ${esc(p.state)}</a>${p.additionalSource?` · <a href="${esc(p.additionalSource)}">Candidate reporting for ${esc(p.state)}</a>`:''}</li>`).join('')}</ul></section>
- <section class="panel" style="margin-top:24px"><h2>Classification rules</h2><p>${esc(standards[0])}</p><ul>${rules}</ul></section>
- <section class="panel" style="margin-top:24px"><h2>Research protocol & limits</h2><p>${esc(standards[2])}</p>
- <p>We reviewed campaign materials, congressional and state records, interviews, debates and reporting. Search coverage is limited by archives, accessibility and publication history. Candidates were not contacted for confirmation.</p></section></div>
- <aside><section class="panel"><h3>Take the research with you</h3><p class="note">CSV contains member-level fields and source URLs. JSON includes the public source trail and historical records.</p><button id="allcsv">Download all profiles · CSV</button><br><br><button id="alljson">Download full dataset · JSON</button><p class="note">Version ${esc(DATA.version)} · ${esc(humanDate(DATA.asOf))}</p></section></aside></div>`;
+ <section class="panel"><h1 class="scope-title">Methodology</h1><p>We reviewed 129 incoming members of the 120th United States Congress, including 110 representatives and 19 senators. That includes first-time members, former members returning after a break in service and sitting members elected to the other chamber. Returning members — people reelected to the same chamber — fall outside this project.</p>
+ <p>Minnesota’s 1st House District is excluded pending a recount. Louisiana’s 5th and 6th House Districts are excluded pending Dec. 12 runoffs.</p>
+ <p>Election results were reviewed through Nov. 27, 2026, with targeted updates through Dec. 2, 2026.</p></section>
+ <section class="panel" style="margin-top:24px"><h2>Classification rules</h2><ul>${rules}</ul></section>
+ <section class="panel" style="margin-top:24px"><h2>Scope</h2><p>To classify an incoming member’s position, we reviewed campaign materials, congressional and state records, interviews, debates and news reporting. Candidates were not contacted for confirmation.</p></section></div>
+ <aside><section class="panel"><h3>Get the data</h3><p class="note">CSV contains member-level fields and source URLs. JSON includes the public source trail and historical records.</p><button id="allcsv">Download all profiles · CSV</button><br><br><button id="alljson">Download full dataset · JSON</button></section></aside></div>`;
  $('#allcsv').onclick=()=>exportCSV(DATA.members);
  $('#alljson').onclick=()=>download('congress-data-center-watch-'+DATA.asOf+'.json',JSON.stringify(DATA,null,2),'application/json');
 }
